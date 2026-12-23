@@ -1,0 +1,669 @@
+{
+  "version": 4,
+  "actualizado": "2026-12-23T19:15:00+00:00",
+  "proximaRevision": "semanal (lunes 06:30 America/Argentina/Buenos_Aires)",
+  "canales": {
+    "debito": "Tarjeta de débito sola (plástico o NFC), sin app ni MODO",
+    "credito": "Tarjeta de crédito sola (plástico o NFC), sin app ni MODO",
+    "app": "App de la estación, pagando con saldo cargado en la app",
+    "app_tarjeta": "App de la estación con la tarjeta vinculada adentro",
+    "app_modo": "App de la estación eligiendo MODO como medio de pago",
+    "modo": "MODO con QR, desde la app del banco o desde la app MODO",
+    "mp": "Mercado Pago con QR o dinero en cuenta",
+    "mp_tarjeta": "Mercado Pago con tarjeta vinculada"
+  },
+  "promos": {
+    "axion-on-quantium": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [
+        "Quantium",
+        "Quantium Diesel X10"
+      ],
+      "condiciones": "Lunes y viernes, solo Quantium y Quantium Diesel X10 pagando desde la app ON. Tope $7.000 mensual en niveles ON 1 y 2; $14.000 en niveles 3 a 5. Para diésel el tope es $7.000 por quincena.",
+      "confianza": "alta",
+      "dias": [
+        1,
+        5
+      ],
+      "emisor": "App ON",
+      "emisorTipo": "estacion",
+      "estacion": "Axion",
+      "fuenteTipo": "Legal oficial de la estación",
+      "fuenteUrl": "https://www.axionenergy.com/beneficios-y-promociones/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "Nivel 1–2",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 7000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "axion-on-super": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [
+        "Nafta Súper"
+      ],
+      "condiciones": "Todos los días en Nafta Súper, en cargas desde 25 litros, pagando desde la app ON.",
+      "confianza": "baja",
+      "dias": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "emisor": "App ON",
+      "emisorTipo": "estacion",
+      "estacion": "Axion",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.diariouno.com.ar/economia/como-ahorrar-miles-pesos-nafta-o-gasoil-diciembre-cada-estacion-servicio-n1624113",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 5,
+      "requisito": "",
+      "segmento": "Desde 25 L",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 0,
+      "topePeriodo": "sin_tope",
+      "vigenciaHasta": ""
+    },
+    "bna-shell-axion-puma-vie": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Viernes, con QR de MODO BNA+ y tarjeta de crédito del Banco Nación, en estaciones adheridas. Con débito solo no aplica.",
+      "confianza": "baja",
+      "dias": [
+        5
+      ],
+      "emisor": "Banco Nación",
+      "emisorTipo": "banco",
+      "estacion": "Shell / Axion / Puma",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "Pide tarjeta de CRÉDITO del BNA",
+      "segmento": "Solo crédito",
+      "tarjetas": [
+        "Visa crédito BNA",
+        "Mastercard crédito BNA"
+      ],
+      "titular": "perfil_b",
+      "tope": 10000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": ""
+    },
+    "bna-ypf-vie": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Se paga con QR de MODO BNA+ y tarjeta de crédito Visa o Mastercard del Banco Nación. El legal excluye el pago con saldo en cuenta o débito solo. Si se obtiene crédito BNA, activar desde Editar.",
+      "confianza": "baja",
+      "dias": [
+        5
+      ],
+      "emisor": "Banco Nación",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — fuentes en conflicto",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 25,
+      "requisito": "Pide tarjeta de CRÉDITO del BNA",
+      "segmento": "Solo crédito",
+      "tarjetas": [
+        "Visa crédito BNA",
+        "Mastercard crédito BNA"
+      ],
+      "titular": "perfil_b",
+      "tope": 13000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": ""
+    },
+    "comafi-unico-axion-lun": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Tope $10.000 semanal para clientes Comafi Único. Pago con MODO usando crédito Visa, crédito Mastercard o Visa débito Comafi.",
+      "confianza": "media",
+      "dias": [
+        1
+      ],
+      "emisor": "Banco Comafi",
+      "emisorTipo": "banco",
+      "estacion": "Axion",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "",
+      "segmento": "Comafi Único",
+      "tarjetas": [
+        "Visa crédito Comafi",
+        "Mastercard crédito Comafi",
+        "Visa débito Comafi"
+      ],
+      "titular": "perfil_a",
+      "tope": 10000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "comafi-unico-puma-vie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Tope $10.000 semanal para clientes Comafi Único. Pago con MODO usando crédito Visa, crédito Mastercard o Visa débito Comafi.",
+      "confianza": "media",
+      "dias": [
+        5
+      ],
+      "emisor": "Banco Comafi",
+      "emisorTipo": "banco",
+      "estacion": "Puma",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.shale24.com/oil-gas/puma-energy-renovo-su-app-puma-pris-suma-pago-modo-reconocimiento-facial-premios-instantaneos-n2071",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "",
+      "segmento": "Comafi Único",
+      "tarjetas": [
+        "Visa crédito Comafi",
+        "Mastercard crédito Comafi",
+        "Visa débito Comafi"
+      ],
+      "titular": "perfil_a",
+      "tope": 10000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "comafi-unico-shell-dom": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Tope $10.000 semanal para clientes Comafi Único. Pago con MODO usando crédito Visa, crédito Mastercard o Visa débito Comafi.",
+      "confianza": "media",
+      "dias": [
+        0
+      ],
+      "emisor": "Banco Comafi",
+      "emisorTipo": "banco",
+      "estacion": "Shell",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "",
+      "segmento": "Comafi Único",
+      "tarjetas": [
+        "Visa crédito Comafi",
+        "Mastercard crédito Comafi",
+        "Visa débito Comafi"
+      ],
+      "titular": "perfil_a",
+      "tope": 10000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "comafi-unico-ypf-sab": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Segmento Comafi Único: tope $10.000 semanal (se renueva los lunes). Pago con MODO usando crédito Visa, crédito Mastercard o Visa débito Comafi.",
+      "confianza": "media",
+      "dias": [
+        6
+      ],
+      "emisor": "Banco Comafi",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "",
+      "segmento": "Comafi Único",
+      "tarjetas": [
+        "Visa crédito Comafi",
+        "Mastercard crédito Comafi",
+        "Visa débito Comafi"
+      ],
+      "titular": "perfil_a",
+      "tope": 10000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "cuentadni-ypffull-finde": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "app",
+      "combustibles": [
+        "SOLO tienda YPF Full — NO incluye nafta ni gasoil"
+      ],
+      "condiciones": "En diciembre Cuenta DNI no tiene reintegro por cargar nafta ni gasoil. El 25% de sábados y domingos es solo para compras dentro de tiendas YPF Full adheridas (kiosco y cafetería).",
+      "confianza": "alta",
+      "dias": [
+        0,
+        6
+      ],
+      "emisor": "Cuenta DNI",
+      "emisorTipo": "billetera",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/descuentos-en-nafta-que-ofrece-cuenta-dni-y-como-ahorrar-en-el-surtidor/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 25,
+      "requisito": "No sirve para cargar combustible",
+      "segmento": "Banco Provincia",
+      "tarjetas": [],
+      "titular": "perfil_b",
+      "tope": 8000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "icbc-ypf-mar": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "La promo es solo para clientes que acrediten sueldo en ICBC. Sin cuenta sueldo en ese banco no aplica; si cambia esa condición se puede activar desde Editar.",
+      "confianza": "media",
+      "dias": [
+        2
+      ],
+      "emisor": "Banco ICBC",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 15,
+      "requisito": "Requiere cobrar sueldo en ICBC",
+      "segmento": "Cuenta sueldo",
+      "tarjetas": [
+        "Mastercard Black crédito ICBC"
+      ],
+      "titular": "perfil_a",
+      "tope": 15000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": ""
+    },
+    "macro-preferencial-ypf-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Alternativa si la tarjeta usada no es Selecta. Pago con MODO y Visa crédito.",
+      "confianza": "alta",
+      "dias": [
+        3
+      ],
+      "emisor": "Banco Macro",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Legal oficial del banco",
+      "fuenteUrl": "https://www.macro.com.ar/selecta/combustible",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 20,
+      "requisito": "",
+      "segmento": "Preferencial / Platinum",
+      "tarjetas": [
+        "Visa crédito Macro"
+      ],
+      "titular": "perfil_a",
+      "tope": 10000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2027-03-31"
+    },
+    "macro-selecta-puma-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Cartera general 20% con tope $8.000. Verificar legal vigente en la app Macro antes de cargar.",
+      "confianza": "media",
+      "dias": [
+        3
+      ],
+      "emisor": "Banco Macro",
+      "emisorTipo": "banco",
+      "estacion": "Puma",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 30,
+      "requisito": "",
+      "segmento": "Selecta",
+      "tarjetas": [
+        "Visa Signature crédito Macro",
+        "Mastercard Black crédito Macro"
+      ],
+      "titular": "perfil_a",
+      "tope": 20000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "macro-selecta-ypf-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Legal oficial Macro: miércoles, 30% con tope según Nivel Selecta (N1 $15.000 · N2 $30.000 · N3 $60.000 · N4 $90.000) pagando con QR MODO desde App Macro o App MODO. En niveles N3 y N4 también incluye Visa débito Macro.",
+      "confianza": "alta",
+      "dias": [
+        3
+      ],
+      "emisor": "Banco Macro",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Legal oficial del banco",
+      "fuenteUrl": "https://www.macro.com.ar/selecta/combustible",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 30,
+      "requisito": "",
+      "segmento": "Selecta",
+      "tarjetas": [
+        "Visa Signature crédito Macro",
+        "Visa débito Macro (N3-N4)"
+      ],
+      "titular": "perfil_a",
+      "tope": 30000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2027-03-31"
+    },
+    "macro-selecta-ypf-mie-adicional": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "modo",
+      "combustibles": [],
+      "condiciones": "Legal oficial Macro: el reintegro vía MODO exige tener una cuenta bancaria propia en Banco Macro asociada a MODO. Con solo la tarjeta adicional no reintegra; si se abre cuenta propia, activar desde Editar.",
+      "confianza": "alta",
+      "dias": [
+        3
+      ],
+      "emisor": "Banco Macro",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Legal oficial del banco",
+      "fuenteUrl": "https://www.macro.com.ar/selecta/combustible",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 30,
+      "requisito": "Exige cuenta Macro propia vinculada a MODO",
+      "segmento": "Adicional Visa crédito",
+      "tarjetas": [
+        "Adicional Visa crédito Macro"
+      ],
+      "titular": "perfil_b",
+      "tope": 30000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2027-03-31"
+    },
+    "mastercard-ypf-lun": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app_tarjeta",
+      "combustibles": [],
+      "condiciones": "Promo de la red Mastercard, independiente del banco emisor. Se paga desde la App YPF con la tarjeta vinculada. Tope semanal por cada tarjeta Mastercard distinta (el valor se actualiza cada semana).",
+      "confianza": "media",
+      "dias": [
+        1
+      ],
+      "emisor": "Mastercard (red)",
+      "emisorTipo": "red",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 35000,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "Cualquier Mastercard",
+      "tarjetas": [
+        "Mastercard Black crédito Macro",
+        "Mastercard crédito Comafi",
+        "Mastercard Black crédito ICBC"
+      ],
+      "titular": "perfil_a",
+      "tope": 6000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "mp-puma-vie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "mp",
+      "combustibles": [],
+      "condiciones": "Viernes pagando con dinero en cuenta desde Mercado Pago en estaciones Puma adheridas. El tope vigente se revisa cada semana.",
+      "confianza": "media",
+      "dias": [
+        5
+      ],
+      "emisor": "Mercado Pago",
+      "emisorTipo": "billetera",
+      "estacion": "Puma",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "Dinero en cuenta",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 5000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "puma-pris-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [
+        "Súper",
+        "Max Premium",
+        "Ion Diesel"
+      ],
+      "condiciones": "Tope por volumen, no por plata: hasta 50 litros por día. Se paga con el QR de la app Puma Pris.",
+      "confianza": "media",
+      "dias": [
+        3
+      ],
+      "emisor": "Puma Pris",
+      "emisorTipo": "estacion",
+      "estacion": "Puma",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "QR Puma",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 0,
+      "topePeriodo": "sin_tope",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "santander-sorpresa-ypf-jue": {
+      "acumulable": false,
+      "aplica": false,
+      "canal": "app_tarjeta",
+      "combustibles": [
+        "Infinia",
+        "Infinia Diesel",
+        "Súper"
+      ],
+      "condiciones": "15% los jueves en YPF con Visa débito Santander desde App YPF. Requiere suscripción paga Sorpresa Santander; si está activa, habilitar desde Editar.",
+      "confianza": "media",
+      "dias": [
+        4
+      ],
+      "emisor": "Banco Santander",
+      "emisorTipo": "banco",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 15,
+      "requisito": "Requiere Sorpresa Santander ($6.400/mes)",
+      "segmento": "Sorpresa",
+      "tarjetas": [
+        "Visa débito Santander"
+      ],
+      "titular": "perfil_b",
+      "tope": 20000,
+      "topePeriodo": "mensual",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "shellbox-vpower-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [
+        "V-Power nafta",
+        "V-Power diésel"
+      ],
+      "condiciones": "Miércoles de V-Power. Solo combustibles V-Power, pagando desde la app Shell Box. La promo se renueva periódicamente.",
+      "confianza": "media",
+      "dias": [
+        3
+      ],
+      "emisor": "Shell Box",
+      "emisorTipo": "estacion",
+      "estacion": "Shell",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.iprofesional.com/actualidad/472316-descuentos-en-nafta-y-gasoil-en-diciembre-como-ahorrar-hasta-30-hoy-en-ypf-y-shell",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "V-Power",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 5000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    },
+    "ypf-app-autodespacho": {
+      "acumulable": true,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [],
+      "condiciones": "Solo en estaciones con autodespacho pagando con App YPF. Se suma al 6% nocturno si se carga de madrugada.",
+      "confianza": "media",
+      "dias": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "emisor": "App YPF",
+      "emisorTipo": "estacion",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 3,
+      "requisito": "",
+      "segmento": "Autodespacho",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 0,
+      "topePeriodo": "sin_tope",
+      "vigenciaHasta": ""
+    },
+    "ypf-app-nocturno": {
+      "acumulable": true,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [],
+      "condiciones": "Solo cargas entre las 00:00 y las 06:00, pagando desde la App YPF. Sin tope y acumulable con el 3% de autodespacho.",
+      "confianza": "media",
+      "dias": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "emisor": "App YPF",
+      "emisorTipo": "estacion",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 6,
+      "requisito": "",
+      "segmento": "00 a 06 hs",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 0,
+      "topePeriodo": "sin_tope",
+      "vigenciaHasta": ""
+    },
+    "ypf-serviclub-infinia-mie": {
+      "acumulable": false,
+      "aplica": true,
+      "canal": "app",
+      "combustibles": [
+        "Infinia"
+      ],
+      "condiciones": "Solo nafta Infinia y solo pagando con saldo transferido a la App YPF (no con tarjeta vinculada ni MODO).",
+      "confianza": "media",
+      "dias": [
+        3
+      ],
+      "emisor": "App YPF",
+      "emisorTipo": "estacion",
+      "estacion": "YPF",
+      "fuenteTipo": "Prensa — falta confirmar legal",
+      "fuenteUrl": "https://www.estaciones.com.ar/2026/12/11/nafta-y-gasoil-las-rebajas-de-hasta-30-que-dan-ypf-shell-axion-y-puma-en-diciembre-2026/",
+      "minCompra": 0,
+      "nfc": false,
+      "pct": 10,
+      "requisito": "",
+      "segmento": "Serviclub",
+      "tarjetas": [],
+      "titular": "ambos",
+      "tope": 5000,
+      "topePeriodo": "semanal",
+      "vigenciaHasta": "2026-12-31"
+    }
+  }
+}
